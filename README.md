@@ -7,11 +7,11 @@ A Spring Boot application that integrates with OpenAI's GPT API to provide chat 
 - **RESTful API**: Simple POST endpoint for chat interactions
 - **OpenAI Integration**: Uses Spring AI framework for seamless OpenAI integration
 - **Spring Boot 3.3.0**: Built with the latest Spring Boot version
-- **Java 23**: Modern Java features and performance
+- **Java 17**: Modern Java features and performance
 
 ## 📋 Prerequisites
 
-- **Java 23** or higher
+- **Java 17** or higher
 - **Maven 3.6** or higher
 - **OpenAI API Key** (for real AI responses)
 
